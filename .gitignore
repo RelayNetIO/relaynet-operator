@@ -1,0 +1,20 @@
+.DS_Store
+*.log
+*.swp
+
+vendor/
+bin/
+dist/
+
+.idea/
+.vscode/
+
+*.test
+coverage.out
+
+.env
+kubeconfig
+
+# Kubernetes
+*.yaml.bak
+*.yml.bak
